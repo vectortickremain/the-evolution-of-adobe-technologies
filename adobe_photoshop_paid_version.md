@@ -20,7 +20,7 @@
 
 <div align="center">
 
-[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Download-FF6B9D?style=for-the-badge&logo=github)](https://share.google/WMRrLVd8Cgm6KRkqB)
+[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Download-FF6B9D?style=for-the-badge&logo=github)](https://share.google/KR72MkCCVgluNprWW)
 
 </div>
 
@@ -81,7 +81,7 @@ Adobe Photoshop是照片编辑的行业标准，但存在问题：
 
 <div align="center">
 
-[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Download-FF6B9D?style=for-the-badge&logo=github)](https://share.google/WMRrLVd8Cgm6KRkqB)
+[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Download-FF6B9D?style=for-the-badge&logo=github)](https://share.google/KR72MkCCVgluNprWW)
 
 </div>
 
@@ -172,7 +172,7 @@ Adobe Photoshop是照片编辑的行业标准，但存在问题：
 
 <div align="center">
 
-[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Download-FF6B9D?style=for-the-badge&logo=github)](https://share.google/WMRrLVd8Cgm6KRkqB)
+[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Download-FF6B9D?style=for-the-badge&logo=github)](https://share.google/KR72MkCCVgluNprWW)
 
 </div>
 
@@ -260,7 +260,7 @@ Adobe Photoshop是照片编辑的行业标准，但存在问题：
 
 <div align="center">
 
-[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Get%20It%20Here-FF6B9D?style=for-the-badge&logo=github)](https://share.google/WMRrLVd8Cgm6KRkqB)
+[![Download Adobe Photoshop Paid Version](https://img.shields.io/badge/Get%20It%20Here-FF6B9D?style=for-the-badge&logo=github)](https://share.google/KR72MkCCVgluNprWW)
 
 </div>
 
